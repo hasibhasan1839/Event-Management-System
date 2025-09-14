@@ -73,7 +73,7 @@ public class CreatAccountPage1 {
     {
         try
         {
-            File file = new File("C:\\Users\\HP\\OneDrive\\Gui\\Start\\src\\start\\Data\\Users.txt");
+            File file = new File("./db/Users.txt");
             file.createNewFile();
             writer  = new FileWriter(file,true);
             writer.write("First Name :"+getFirstname()+"\n");
