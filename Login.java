@@ -106,7 +106,7 @@ public Login() {
                     try {
                         String emailS ="Email :" + email;
                         String passwordS ="Password :" + password;
-                        BufferedReader reader = new BufferedReader(new FileReader("C:/Users/HP/OneDrive/Gui/Start/src/start/Data/Users.txt"));
+                        BufferedReader reader = new BufferedReader(new FileReader("./db/Users.txt"));
 
                         int totalLines = 0;
                         while (reader.readLine() != null)
@@ -114,9 +114,9 @@ public Login() {
                         reader.close();
 
                        for (int i = 0; i <= totalLines; i++) {
-                          String line = Files.readAllLines(Paths.get("C:/Users/HP/OneDrive/Gui/Start/src/start/Data/Users.txt")).get(i);
+                          String line = Files.readAllLines(Paths.get("./db/Users.txt")).get(i);
                             if (line.equals(emailS)) {
-                               String line2 = Files.readAllLines(Paths.get("C:/Users/HP/OneDrive/Gui/Start/src/start/Data/Users.txt")).get((i +1));
+                               String line2 = Files.readAllLines(Paths.get("./db/Users.txt")).get((i +1));
                                 if (line2.equals(passwordS)) {
                                     JOptionPane.showMessageDialog(null, "Login Successful.", "",
                                             JOptionPane.WARNING_MESSAGE);

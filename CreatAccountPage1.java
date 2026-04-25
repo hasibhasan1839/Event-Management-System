@@ -98,7 +98,7 @@ public class CreatAccountPage1 {
     public boolean getAccount(String email,String password)
     {
         boolean isAuth = false;
-        String path ="C:\\Users\\HP\\OneDrive\\Gui\\Start\\src\\start\\Data\\Users.txt";
+        String path ="./db/users.txt";
        File file = new File(path);
         try{
             sc = new Scanner(file);
@@ -111,7 +111,7 @@ public class CreatAccountPage1 {
                     isAuth=true;
 				try
 				{
-					file = new File("C:\\Users\\HP\\OneDrive\\Gui\\Start\\src\\start\\Data\\Temp.txt");
+					file = new File(path);
 					file.createNewFile();
 					writer  = new FileWriter(file,true);
 					writer.write(email+"\t");
